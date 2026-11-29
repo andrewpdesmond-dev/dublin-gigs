@@ -1,101 +1,5 @@
 [
     {
-        "date": "2026-11-27",
-        "act": "The Fat Lady Sings - Two Day Ticket",
-        "venue": "Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "UB40 ft. Ali Campbell: Big Love Tour",
-        "venue": "3Arena",
-        "genre": "Reggae",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "The Chris Rea Experience - Chris Rea's Greatest Hits",
-        "venue": "Ambassador Theatre",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Dear Willow",
-        "venue": "Academy 2",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Dea Matrona",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Swae Lee - Same Difference Tour",
-        "venue": "3Olympia Theatre",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Stop Making Sense Live",
-        "venue": "The Button Factory",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Pixel Grip",
-        "venue": "The Workmans Club",
-        "genre": "Dance/Electronic",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "The Fat Lady Sings",
-        "venue": "Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Bell X1",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "Mundy Live in Lucan - Nov 28",
-        "venue": "Courtney's of Lucan",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-11-28",
-        "act": "These Charming Men - Smiths and Morrissey Tribute Band ( Standing Gig )",
-        "venue": "Abbey Tavern",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-11-29",
         "act": "Evergrey",
         "venue": "Opium",
@@ -398,5 +302,93 @@
         "genre": "Rock",
         "price": "Check Site",
         "status": "Sold Out"
+    },
+    {
+        "date": "2026-12-04",
+        "act": "Martin Luke Brown",
+        "venue": "Upstairs At Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "A Very Dublin Christmas: Dr. Seuss' How the Grinch Stole Christmas",
+        "venue": "RDS Simmonscourt",
+        "genre": "Family",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "Saor",
+        "venue": "Academy 2",
+        "genre": "Metal",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "Aaron Rowe",
+        "venue": "3Olympia Theatre",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "The Frank and Walters",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "The Style Councillors",
+        "venue": "The Sugar Club",
+        "genre": "Undefined",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "Really Good Time",
+        "venue": "The Button Factory",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "thistle.",
+        "venue": "The Sound House",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
+        "act": "Block Rockin Beats",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-06",
+        "act": "EsDeeKid",
+        "venue": "3Arena",
+        "genre": "Hip-Hop/Rap",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-06",
+        "act": "Tinie Tempah",
+        "venue": "The Academy",
+        "genre": "Hip-Hop/Rap",
+        "price": "Check Site",
+        "status": "Available"
     }
 ]
