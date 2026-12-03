@@ -1,85 +1,5 @@
 [
     {
-        "date": "2026-12-01",
-        "act": "Bryson Tiller Presents: The Neo Trapsoul Tour",
-        "venue": "3Arena",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-01",
-        "act": "Nemzzz",
-        "venue": "The Academy",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-01",
-        "act": "Hans Williams",
-        "venue": "Academy 2",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-01",
-        "act": "A Very Dublin Christmas: Rocky in Concert",
-        "venue": "RDS Simmonscourt",
-        "genre": "Family",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-01",
-        "act": "Jessie Ware: The Superbloom Tour 2026",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-01",
-        "act": "Cory Wong",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-01",
-        "act": "Liam O Maonlai & Ronan O Snodaigh",
-        "venue": "Whelans",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-02",
-        "act": "Placebo - 30th Anniversary Tour",
-        "venue": "3Arena",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-02",
-        "act": "Jessie Ware: The Superbloom Tour 2026",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-02",
-        "act": "Getdown Services",
-        "venue": "Vicar Street",
-        "genre": "Dance/Electronic",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-03",
         "act": "Simple Things",
         "venue": "The Button Factory",
@@ -249,6 +169,14 @@
     },
     {
         "date": "2026-12-05",
+        "act": "thistle.",
+        "venue": "The Sound House",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-05",
         "act": "The Frank and Walters",
         "venue": "The Academy",
         "genre": "Rock",
@@ -267,14 +195,6 @@
         "date": "2026-12-05",
         "act": "Really Good Time",
         "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "thistle.",
-        "venue": "The Sound House",
         "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
@@ -388,6 +308,86 @@
         "act": "Nia Archives - Emotional World Tour",
         "venue": "Vicar Street",
         "genre": "Dance/Electronic",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-08",
+        "act": "Issue.10 - Kapayja / Penny's Band / Boys of Summer",
+        "venue": "Ballroom AT Grand Social",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-08",
+        "act": "Child of Prague",
+        "venue": "Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
+        "act": "The Pogues",
+        "venue": "3Arena",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
+        "act": "Sevendust",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
+        "act": "Young Eman",
+        "venue": "Academy 2",
+        "genre": "Hip-Hop/Rap",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
+        "act": "Ash",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
+        "act": "Leap: Entropy World Tour",
+        "venue": "The Grand Social",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
+        "act": "Alabama 3",
+        "venue": "Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-10",
+        "act": "The Mary Wallopers",
+        "venue": "3Arena",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-10",
+        "act": "Tiffany Day - Halo Tour Europe",
+        "venue": "The Academy",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
