@@ -1,56 +1,8 @@
 [
     {
-        "date": "2026-12-03",
-        "act": "Simple Things",
-        "venue": "The Button Factory",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-03",
-        "act": "Enter Shikari",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-03",
-        "act": "A Very Dublin Christmas: Merry Swiftmas",
-        "venue": "RDS Simmonscourt",
-        "genre": "Family",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-03",
-        "act": "Rin",
-        "venue": "Upstairs At Whelans",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-03",
-        "act": "Gareth: Halfway Home Tour 2026",
-        "venue": "Whelans",
-        "genre": "Country",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-03",
-        "act": "Ethan Regan - Young Regan Tour",
-        "venue": "The Workmans Club",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-04",
         "act": "One Night In Nashville",
-        "venue": "Green Room at The Academy",
+        "venue": "Academy 2",
         "genre": "Country",
         "price": "Check Site",
         "status": "Available"
@@ -257,7 +209,7 @@
     },
     {
         "date": "2026-12-07",
-        "act": "The Australian Pink Floyd",
+        "act": "The Australian Pink Floyd Show",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
@@ -289,7 +241,7 @@
     },
     {
         "date": "2026-12-08",
-        "act": "The Australian Pink Floyd",
+        "act": "The Australian Pink Floyd Show",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
@@ -387,6 +339,54 @@
         "date": "2026-12-10",
         "act": "Tiffany Day - Halo Tour Europe",
         "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-10",
+        "act": "The Coronas",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-10",
+        "act": "Pa Sheehy",
+        "venue": "The Button Factory",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-10",
+        "act": "Madra Salach",
+        "venue": "Vicar Street",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-10",
+        "act": "Switch Angel",
+        "venue": "The Sound House",
+        "genre": "Dance/Electronic",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-11",
+        "act": "Skerryvore",
+        "venue": "Green Room at The Academy",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-11",
+        "act": "The Coronas",
+        "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
