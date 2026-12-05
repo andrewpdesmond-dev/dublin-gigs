@@ -1,101 +1,5 @@
 [
     {
-        "date": "2026-12-04",
-        "act": "One Night In Nashville",
-        "venue": "Academy 2",
-        "genre": "Country",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "The Essential Phil Collins",
-        "venue": "Ambassador Theatre",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "A Very Dublin Christmas: Love Actually in Concert",
-        "venue": "RDS Simmonscourt",
-        "genre": "Family",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Enter Shikari",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Jamie Duffy",
-        "venue": "3Olympia Theatre",
-        "genre": "Classical",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Florentenes",
-        "venue": "Curveball",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Kormac",
-        "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "David Kitt",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Genesis Owusu",
-        "venue": "Whelans",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Jackie Evans",
-        "venue": "The Workmans Club",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "how r u",
-        "venue": "BELLOBAR",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-04",
-        "act": "Martin Luke Brown",
-        "venue": "Upstairs At Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-05",
         "act": "A Very Dublin Christmas: Dr. Seuss' How the Grinch Stole Christmas",
         "venue": "RDS Simmonscourt",
@@ -209,7 +113,7 @@
     },
     {
         "date": "2026-12-07",
-        "act": "The Australian Pink Floyd Show",
+        "act": "The Australian Pink Floyd",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
@@ -241,7 +145,7 @@
     },
     {
         "date": "2026-12-08",
-        "act": "The Australian Pink Floyd Show",
+        "act": "The Australian Pink Floyd",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
@@ -289,6 +193,14 @@
     },
     {
         "date": "2026-12-09",
+        "act": "Leap: Entropy World Tour",
+        "venue": "The Grand Social",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-09",
         "act": "Sevendust",
         "venue": "The Academy",
         "genre": "Rock",
@@ -307,14 +219,6 @@
         "date": "2026-12-09",
         "act": "Ash",
         "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-09",
-        "act": "Leap: Entropy World Tour",
-        "venue": "The Grand Social",
         "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
@@ -388,6 +292,102 @@
         "act": "The Coronas",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-11",
+        "act": "Esmeralda Road",
+        "venue": "The Workmans Club",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-11",
+        "act": "Keg: Relaxing Near the Hospital Album Tour",
+        "venue": "Upstairs At Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Sold Out"
+    },
+    {
+        "date": "2026-12-11",
+        "act": "The Riptide Movement",
+        "venue": "Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-11",
+        "act": "For Those I Love",
+        "venue": "Vicar Street",
+        "genre": "Dance/Electronic",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Kevin Atwater",
+        "venue": "Academy 2",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "The Coronas",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "The Blades",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Sloucho",
+        "venue": "The Sound House",
+        "genre": "Dance/Electronic",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Esmeralda Road",
+        "venue": "The Workmans Club",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Liam Lynch",
+        "venue": "Upstairs At Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Dove Ellis",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Beoga with guests Aldoc",
+        "venue": "Whelans",
+        "genre": "World",
         "price": "Check Site",
         "status": "Available"
     }
