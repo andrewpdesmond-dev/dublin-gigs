@@ -1,69 +1,5 @@
 [
     {
-        "date": "2026-12-05",
-        "act": "A Very Dublin Christmas: Dr. Seuss' How the Grinch Stole Christmas",
-        "venue": "RDS Simmonscourt",
-        "genre": "Family",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "Saor",
-        "venue": "Academy 2",
-        "genre": "Metal",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "Aaron Rowe",
-        "venue": "3Olympia Theatre",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "thistle.",
-        "venue": "The Sound House",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "The Frank and Walters",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "The Style Councillors",
-        "venue": "The Sugar Club",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "Really Good Time",
-        "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-05",
-        "act": "Block Rockin Beats",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-06",
         "act": "EsDeeKid",
         "venue": "3Arena",
@@ -388,6 +324,70 @@
         "act": "Beoga with guests Aldoc",
         "venue": "Whelans",
         "genre": "World",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Picturehouse Live in Lucan - Dec 12",
+        "venue": "Courtney's of Lucan",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
+        "act": "Paddy Casey & Mundy - Fitzpatrick Castle - Dec 12th",
+        "venue": "Fitzpatrick Castle Hotel",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-13",
+        "act": "The Coronas",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Sold Out"
+    },
+    {
+        "date": "2026-12-13",
+        "act": "Duke Special \" Songs From the Deep Forest \" 20th Anniversary",
+        "venue": "Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-13",
+        "act": "All Things Eve",
+        "venue": "Upstairs At Whelans",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-13",
+        "act": "Beoga with guest Rua R\u00ed",
+        "venue": "The Workmans Club",
+        "genre": "World",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-13",
+        "act": "Block Rockin Beats",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-14",
+        "act": "Razorlight - 'America' 20th Anniversary Tour",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
