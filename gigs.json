@@ -1,45 +1,5 @@
 [
     {
-        "date": "2026-12-06",
-        "act": "EsDeeKid",
-        "venue": "3Arena",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-06",
-        "act": "Tinie Tempah",
-        "venue": "The Academy",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-06",
-        "act": "Aaron Rowe",
-        "venue": "3Olympia Theatre",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-06",
-        "act": "Sam Shackleton",
-        "venue": "Whelans",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-06",
-        "act": "Moncrieff",
-        "venue": "Opium",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-07",
         "act": "Sex Pistols & Frank Carter",
         "venue": "3Arena",
@@ -387,6 +347,54 @@
         "date": "2026-12-14",
         "act": "Razorlight - 'America' 20th Anniversary Tour",
         "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-14",
+        "act": "Celine Byrne - a Christmas Celebration",
+        "venue": "Bord G\u00e1is Energy Theatre",
+        "genre": "Classical",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-14",
+        "act": "Elle Coves",
+        "venue": "Upstairs At Whelans",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-14",
+        "act": "Beoga with guest MayKay",
+        "venue": "The Grand Social",
+        "genre": "World",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-15",
+        "act": "Florence Road",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-15",
+        "act": "Mammoth",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-15",
+        "act": "Big Sleep",
+        "venue": "Whelans",
         "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
