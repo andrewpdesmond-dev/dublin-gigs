@@ -1,37 +1,5 @@
 [
     {
-        "date": "2026-12-07",
-        "act": "Sex Pistols & Frank Carter",
-        "venue": "3Arena",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-07",
-        "act": "The Australian Pink Floyd",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-07",
-        "act": "Christy Moore",
-        "venue": "Vicar Street",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-07",
-        "act": "Ruti",
-        "venue": "The Sound House",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-08",
         "act": "SLIFT",
         "venue": "The Academy",
@@ -297,6 +265,14 @@
     },
     {
         "date": "2026-12-12",
+        "act": "Roll With It - The Ultimate Oasis Tribute",
+        "venue": "Abbey Tavern",
+        "genre": "Undefined",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-12",
         "act": "Paddy Casey & Mundy - Fitzpatrick Castle - Dec 12th",
         "venue": "Fitzpatrick Castle Hotel",
         "genre": "Rock",
@@ -396,6 +372,30 @@
         "act": "Big Sleep",
         "venue": "Whelans",
         "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-15",
+        "act": "Damien Dempsey",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-15",
+        "act": "Abigail Rose",
+        "venue": "The Workmans Club",
+        "genre": "Country",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-16",
+        "act": "Kneecap",
+        "venue": "3Arena",
+        "genre": "Hip-Hop/Rap",
         "price": "Check Site",
         "status": "Available"
     }
