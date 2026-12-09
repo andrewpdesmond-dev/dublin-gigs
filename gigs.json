@@ -1,53 +1,5 @@
 [
     {
-        "date": "2026-12-08",
-        "act": "SLIFT",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-08",
-        "act": "The Australian Pink Floyd",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-08",
-        "act": "Tilt #44",
-        "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-08",
-        "act": "Nia Archives - Emotional World Tour",
-        "venue": "Vicar Street",
-        "genre": "Dance/Electronic",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-08",
-        "act": "Issue.10 - Kapayja / Penny's Band / Boys of Summer",
-        "venue": "Ballroom AT Grand Social",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-08",
-        "act": "Child of Prague",
-        "venue": "Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-09",
         "act": "The Pogues",
         "venue": "3Arena",
@@ -396,6 +348,54 @@
         "act": "Kneecap",
         "venue": "3Arena",
         "genre": "Hip-Hop/Rap",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-16",
+        "act": "Florence Road",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-16",
+        "act": "Bleech 9:3",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-16",
+        "act": "Damien Dempsey",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-16",
+        "act": "Abigail Rose",
+        "venue": "The Workmans Club",
+        "genre": "Country",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-17",
+        "act": "All Folk'd Up",
+        "venue": "Academy 2",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-17",
+        "act": "Blondshell",
+        "venue": "The Academy",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
