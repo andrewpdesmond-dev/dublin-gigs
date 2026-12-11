@@ -1,59 +1,11 @@
 [
     {
-        "date": "2026-12-10",
-        "act": "The Mary Wallopers",
-        "venue": "3Arena",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-10",
-        "act": "Tiffany Day - Halo Tour Europe",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-10",
-        "act": "The Coronas",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-10",
-        "act": "Pa Sheehy",
-        "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-10",
-        "act": "Madra Salach",
-        "venue": "Vicar Street",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-10",
-        "act": "Switch Angel",
-        "venue": "The Sound House",
-        "genre": "Dance/Electronic",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-11",
         "act": "Skerryvore",
         "venue": "Green Room at The Academy",
         "genre": "Folk",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-11",
@@ -61,7 +13,7 @@
         "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-11",
@@ -69,7 +21,7 @@
         "venue": "The Workmans Club",
         "genre": "Rock",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-11",
@@ -85,7 +37,7 @@
         "venue": "Whelans",
         "genre": "Rock",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-11",
@@ -93,7 +45,7 @@
         "venue": "Vicar Street",
         "genre": "Dance/Electronic",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-12",
@@ -169,7 +121,7 @@
     },
     {
         "date": "2026-12-12",
-        "act": "Roll With It - The Ultimate Oasis Tribute",
+        "act": "Roll With It - The Ultimate Oasis Tribute Doors 730pm",
         "venue": "Abbey Tavern",
         "genre": "Undefined",
         "price": "Check Site",
@@ -396,6 +348,54 @@
         "act": "Skagaboo - the Last Dance",
         "venue": "The Academy",
         "genre": "Hip-Hop/Rap",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-18",
+        "act": "DUG",
+        "venue": "The Button Factory",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-18",
+        "act": "Damien Dempsey",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-18",
+        "act": "World News",
+        "venue": "Upstairs At Whelans",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-19",
+        "act": "Green Lung + High On Fire + Gnome",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-19",
+        "act": "Cillian Brennan",
+        "venue": "Academy 2",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-19",
+        "act": "DUG",
+        "venue": "The Button Factory",
+        "genre": "Folk",
         "price": "Check Site",
         "status": "Available"
     }
