@@ -1,93 +1,5 @@
 [
     {
-        "date": "2026-12-12",
-        "act": "Kevin Atwater",
-        "venue": "Academy 2",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "The Coronas",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "The Blades",
-        "venue": "The Academy",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Sloucho",
-        "venue": "The Sound House",
-        "genre": "Dance/Electronic",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Esmeralda Road",
-        "venue": "The Workmans Club",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Liam Lynch",
-        "venue": "Upstairs At Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Dove Ellis",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Beoga with guests Aldoc",
-        "venue": "Whelans",
-        "genre": "World",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Picturehouse Live in Lucan - Dec 12",
-        "venue": "Courtney's of Lucan",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Roll With It - The Ultimate Oasis Tribute Doors 730pm",
-        "venue": "Abbey Tavern",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-12",
-        "act": "Paddy Casey & Mundy - Fitzpatrick Castle - Dec 12th",
-        "venue": "Fitzpatrick Castle Hotel",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-13",
         "act": "The Coronas",
         "venue": "3Olympia Theatre",
@@ -396,6 +308,94 @@
         "act": "Home Alone in Concert",
         "venue": "3Arena",
         "genre": "Classical",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-20",
+        "act": "Damien Dempsey",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-20",
+        "act": "Morgana",
+        "venue": "Whelans",
+        "genre": "Country",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-21",
+        "act": "Home Alone in Concert",
+        "venue": "3Arena",
+        "genre": "Classical",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-21",
+        "act": "Lisa O'Neill",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-22",
+        "act": "Damien Dempsey",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-23",
+        "act": "Damien Dempsey",
+        "venue": "Vicar Street",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-27",
+        "act": "George Murphy & Friends - Lucan - Dec 27",
+        "venue": "Courtney's of Lucan",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-28",
+        "act": "The Year Grunge Broke",
+        "venue": "The Button Factory",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-28",
+        "act": "Paddy Casey",
+        "venue": "Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-28",
+        "act": "The Dublin Legends",
+        "venue": "Vicar Street",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-29",
+        "act": "The Scratch",
+        "venue": "Vicar Street",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
