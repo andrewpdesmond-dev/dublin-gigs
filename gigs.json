@@ -1,51 +1,11 @@
 [
     {
-        "date": "2026-12-13",
-        "act": "The Coronas",
-        "venue": "3Olympia Theatre",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Sold Out"
-    },
-    {
-        "date": "2026-12-13",
-        "act": "Duke Special \" Songs From the Deep Forest \" 20th Anniversary",
-        "venue": "Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-13",
-        "act": "All Things Eve",
-        "venue": "Upstairs At Whelans",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-13",
-        "act": "Beoga with guest Rua R\u00ed",
-        "venue": "The Workmans Club",
-        "genre": "World",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-13",
-        "act": "Block Rockin Beats",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-14",
         "act": "Razorlight - 'America' 20th Anniversary Tour",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-14",
@@ -53,7 +13,7 @@
         "venue": "Bord G\u00e1is Energy Theatre",
         "genre": "Classical",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-14",
@@ -61,7 +21,7 @@
         "venue": "Upstairs At Whelans",
         "genre": "Pop",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-14",
@@ -69,7 +29,7 @@
         "venue": "The Grand Social",
         "genre": "World",
         "price": "Check Site",
-        "status": "Available"
+        "status": "Sold Out"
     },
     {
         "date": "2026-12-15",
@@ -396,6 +356,46 @@
         "act": "The Scratch",
         "venue": "Vicar Street",
         "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-29",
+        "act": "George Murphy & Friends - Live at the Abbey Tavern Howth",
+        "venue": "Abbey Tavern",
+        "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-30",
+        "act": "Sleeping Booty - It All Starts with a Prick!",
+        "venue": "3Olympia Theatre",
+        "genre": "Undefined",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-31",
+        "act": "Nyf Dublin Matinee Countdown Concert - the Academic",
+        "venue": "Dublin Castle",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-31",
+        "act": "Nyf Dublin Countdown Concert",
+        "venue": "Dublin Castle",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2026-12-31",
+        "act": "Mack Fleetwood",
+        "venue": "Whelans",
+        "genre": "Undefined",
         "price": "Check Site",
         "status": "Available"
     }
