@@ -1,49 +1,17 @@
 [
     {
-        "date": "2026-12-17",
-        "act": "All Folk'd Up",
-        "venue": "Academy 2",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-17",
-        "act": "Blondshell",
-        "venue": "The Academy",
+        "date": "2026-12-18",
+        "act": "Kodaline",
+        "venue": "3Arena",
         "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-17",
-        "act": "Scustin",
-        "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-17",
-        "act": "SexyTadhg",
-        "venue": "Vicar Street",
-        "genre": "Other",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-17",
-        "act": "Aniar",
-        "venue": "Upstairs At Whelans",
-        "genre": "Folk",
         "price": "Check Site",
         "status": "Available"
     },
     {
         "date": "2026-12-18",
-        "act": "Kodaline",
-        "venue": "3Arena",
-        "genre": "Rock",
+        "act": "DUG",
+        "venue": "The Button Factory",
+        "genre": "Folk",
         "price": "Check Site",
         "status": "Available"
     },
@@ -60,14 +28,6 @@
         "act": "Skagaboo - the Last Dance",
         "venue": "The Academy",
         "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-18",
-        "act": "DUG",
-        "venue": "The Button Factory",
-        "genre": "Folk",
         "price": "Check Site",
         "status": "Available"
     },
@@ -97,17 +57,17 @@
     },
     {
         "date": "2026-12-19",
-        "act": "Cillian Brennan",
-        "venue": "Academy 2",
-        "genre": "Rock",
+        "act": "DUG",
+        "venue": "The Button Factory",
+        "genre": "Folk",
         "price": "Check Site",
         "status": "Available"
     },
     {
         "date": "2026-12-19",
-        "act": "DUG",
-        "venue": "The Button Factory",
-        "genre": "Folk",
+        "act": "Cillian Brennan",
+        "venue": "Academy 2",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     },
@@ -396,6 +356,46 @@
         "act": "An Intimate Evening with: First Aid Kit",
         "venue": "3Olympia Theatre",
         "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-19",
+        "act": "Five Finger Death Punch + Lamb of God + Bleed From Within",
+        "venue": "3Arena",
+        "genre": "Metal",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-19",
+        "act": "The Milk Carton Kids",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-20",
+        "act": "Almost Monday - Thank God It's Almost Monday Tour",
+        "venue": "The Button Factory",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-20",
+        "act": "Holly Humberstone",
+        "venue": "3Olympia Theatre",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-20",
+        "act": "Ovven",
+        "venue": "BELLOBAR",
+        "genre": "Alternative",
         "price": "Check Site",
         "status": "Available"
     }
