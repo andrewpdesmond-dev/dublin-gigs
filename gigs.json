@@ -1,53 +1,5 @@
 [
     {
-        "date": "2026-12-18",
-        "act": "Kodaline",
-        "venue": "3Arena",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-18",
-        "act": "DUG",
-        "venue": "The Button Factory",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-18",
-        "act": "The Clockworks",
-        "venue": "Academy 2",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-18",
-        "act": "Skagaboo - the Last Dance",
-        "venue": "The Academy",
-        "genre": "Hip-Hop/Rap",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-18",
-        "act": "Damien Dempsey",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-18",
-        "act": "World News",
-        "venue": "Upstairs At Whelans",
-        "genre": "Pop",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-19",
         "act": "Green Lung + High On Fire + Gnome",
         "venue": "The Academy",
@@ -396,6 +348,54 @@
         "act": "Ovven",
         "venue": "BELLOBAR",
         "genre": "Alternative",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-21",
+        "act": "Electric Callboy - Tanzneid World Tour",
+        "venue": "3Arena",
+        "genre": "Metal",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-21",
+        "act": "Electric Callboy VIP Upgrades (Event Ticket Not Included)",
+        "venue": "3Arena",
+        "genre": "Metal",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-21",
+        "act": "Mikaela Davis",
+        "venue": "Upstairs At Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-22",
+        "act": "Anthony Gomes",
+        "venue": "The Academy",
+        "genre": "Blues",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-23",
+        "act": "Two Door Cinema Club",
+        "venue": "3Arena",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-23",
+        "act": "Dummy",
+        "venue": "BELLOBAR",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
