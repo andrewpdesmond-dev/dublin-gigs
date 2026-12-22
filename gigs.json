@@ -1,21 +1,5 @@
 [
     {
-        "date": "2026-12-21",
-        "act": "Home Alone in Concert",
-        "venue": "3Arena",
-        "genre": "Classical",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-21",
-        "act": "Lisa O'Neill",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-22",
         "act": "Damien Dempsey",
         "venue": "Vicar Street",
@@ -395,6 +379,22 @@
         "date": "2027-01-28",
         "act": "Chuck Ragan",
         "venue": "Whelans",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-29",
+        "act": "Scouting for Girls",
+        "venue": "The Academy",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-29",
+        "act": "Good Health Good Wealth",
+        "venue": "The Workmans Club",
         "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
