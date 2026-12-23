@@ -1,13 +1,5 @@
 [
     {
-        "date": "2026-12-22",
-        "act": "Damien Dempsey",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-23",
         "act": "Damien Dempsey",
         "venue": "Vicar Street",
@@ -396,6 +388,14 @@
         "act": "Good Health Good Wealth",
         "venue": "The Workmans Club",
         "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-29",
+        "act": "Gold Panda",
+        "venue": "The Grand Social",
+        "genre": "Dance/Electronic",
         "price": "Check Site",
         "status": "Available"
     }
