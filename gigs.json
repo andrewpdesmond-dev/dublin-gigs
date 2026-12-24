@@ -1,13 +1,5 @@
 [
     {
-        "date": "2026-12-23",
-        "act": "Damien Dempsey",
-        "venue": "Vicar Street",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-27",
         "act": "George Murphy & Friends - Lucan - Dec 27",
         "venue": "Courtney's of Lucan",
@@ -313,7 +305,7 @@
     },
     {
         "date": "2027-01-26",
-        "act": "Jos\u00e9 Gonz\u00e1lez",
+        "act": "Jose Gonzalez",
         "venue": "Vicar Street",
         "genre": "Folk",
         "price": "Check Site",
@@ -396,6 +388,14 @@
         "act": "Gold Panda",
         "venue": "The Grand Social",
         "genre": "Dance/Electronic",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-29",
+        "act": "Adam Cohen - Everybody Knows Leonard Cohen '27 - Premium Priced Seats",
+        "venue": "3Arena",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
