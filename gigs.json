@@ -1,29 +1,5 @@
 [
     {
-        "date": "2026-12-28",
-        "act": "The Year Grunge Broke",
-        "venue": "The Button Factory",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-28",
-        "act": "Paddy Casey",
-        "venue": "Whelans",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-28",
-        "act": "The Dublin Legends",
-        "venue": "Vicar Street",
-        "genre": "Folk",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-29",
         "act": "The Scratch",
         "venue": "Vicar Street",
@@ -396,6 +372,30 @@
         "act": "Adam Cohen - Everybody Knows Leonard Cohen '27",
         "venue": "3Arena",
         "genre": "Rock",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-30",
+        "act": "Slow Pulp",
+        "venue": "The Button Factory",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-30",
+        "act": "Altego: the Horsepower World Tour",
+        "venue": "The Academy",
+        "genre": "Dance/Electronic",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-30",
+        "act": "Nubiyan Twist",
+        "venue": "Opium",
+        "genre": "R&B",
         "price": "Check Site",
         "status": "Available"
     }
