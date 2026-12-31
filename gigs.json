@@ -1,13 +1,5 @@
 [
     {
-        "date": "2026-12-30",
-        "act": "Sleeping Booty - It All Starts with a Prick!",
-        "venue": "3Olympia Theatre",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2026-12-31",
         "act": "Nyf Dublin Matinee Countdown Concert - the Academic",
         "venue": "Dublin Castle",
@@ -396,6 +388,14 @@
         "act": "John Spillane - Live in Lucan - Jan 30",
         "venue": "Courtney's of Lucan",
         "genre": "Folk",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-30",
+        "act": "ABBAesque - Killiney - Jan 30",
+        "venue": "Fitzpatrick Castle Hotel",
+        "genre": "Undefined",
         "price": "Check Site",
         "status": "Available"
     }
