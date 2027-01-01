@@ -1,29 +1,5 @@
 [
     {
-        "date": "2026-12-31",
-        "act": "Nyf Dublin Matinee Countdown Concert - the Academic",
-        "venue": "Dublin Castle",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-31",
-        "act": "Nyf Dublin Countdown Concert",
-        "venue": "Dublin Castle",
-        "genre": "Rock",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
-        "date": "2026-12-31",
-        "act": "Mack Fleetwood",
-        "venue": "Whelans",
-        "genre": "Undefined",
-        "price": "Check Site",
-        "status": "Available"
-    },
-    {
         "date": "2027-01-04",
         "act": "The Dedication to Phil Lynott",
         "venue": "Vicar Street",
@@ -313,6 +289,14 @@
     },
     {
         "date": "2027-01-29",
+        "act": "Cliffords",
+        "venue": "The Sound House",
+        "genre": "Rock",
+        "price": "Check Site",
+        "status": "Sold Out"
+    },
+    {
+        "date": "2027-01-29",
         "act": "Scouting for Girls",
         "venue": "The Academy",
         "genre": "Rock",
@@ -396,6 +380,22 @@
         "act": "ABBAesque - Killiney - Jan 30",
         "venue": "Fitzpatrick Castle Hotel",
         "genre": "Undefined",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-31",
+        "act": "Slow Pulp",
+        "venue": "The Button Factory",
+        "genre": "Pop",
+        "price": "Check Site",
+        "status": "Available"
+    },
+    {
+        "date": "2027-01-31",
+        "act": "Dead Poet Society",
+        "venue": "The Academy",
+        "genre": "Rock",
         "price": "Check Site",
         "status": "Available"
     }
